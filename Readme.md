@@ -10,12 +10,12 @@ The entire process, from data preprocessing and model training to final inferenc
 
 ## 📜 Table of Contents
 
-  - [Features](https://www.google.com/search?q=%23-features)
-  - [Workflow Pipeline](https://www.google.com/search?q=%23-workflow-pipeline)
-  - [Setup and Installation](https://www.google.com/search?q=%23-setup-and-installation)
-  - [Usage](https://www.google.com/search?q=%23-usage)
-  - [Code Structure Breakdown](https://www.google.com/search?q=%23-code-structure-breakdown)
-  - [License](https://www.google.com/search?q=%23-license)
+  - [Features]
+  - [Workflow Pipeline]
+  - [Setup and Installation]
+  - [Usage]
+  - [Code Structure Breakdown]
+  - [License]
 
 -----
 
@@ -162,6 +162,7 @@ The Python script is organized into logical sections:
 ## 📄 License
 
 This project is licensed under the MIT License. See the `LICENSE` file for more details.
+
 
 
 
